@@ -1,0 +1,986 @@
+{
+	"Airport Terminal A": {
+		"full_name": "Airport Terminal A",
+		"latitude": 39.875992154,
+		"longitude": -75.246573739,
+		"line": "Airport Line"
+	},
+	"Airport Terminal B": {
+		"full_name": "Airport Terminal B",
+		"latitude": 39.87638033,
+		"longitude": -75.244632724,
+		"line": "Airport Line"
+	},
+	"Airport Terminal C-D": {
+		"full_name": "Airport Terminals C & D",
+		"latitude": 39.877322491,
+		"longitude": -75.241542413,
+		"line": "Airport Line"
+	},
+	"Airport Terminal E-F": {
+		"full_name": "Airport Terminals E & F",
+		"latitude": 39.878980963,
+		"longitude": -75.240039995,
+		"line": "Airport Line"
+	},
+	"Eastwick Station": {
+		"full_name": "Eastwick Station",
+		"latitude": 39.891650505,
+		"longitude": -75.244980619,
+		"line": "Airport Line"
+	},
+	"Chestnut Hill East": {
+		"full_name": "Chestnut Hill East",
+		"latitude": 40.081041612,
+		"longitude": -75.207758959,
+		"line": "Chestnut Hill East Line"
+	},
+	"Germantown": {
+		"full_name": "Germantown",
+		"latitude": 40.037838595,
+		"longitude": -75.17193487,
+		"line": "Chestnut Hill East Line"
+	},
+	"Gravers": {
+		"full_name": "Gravers",
+		"latitude": 40.077462288,
+		"longitude": -75.201841836,
+		"line": "Chestnut Hill East Line"
+	},
+	"Mount Airy": {
+		"full_name": "Mount Airy",
+		"latitude": 40.065255796,
+		"longitude": -75.191044307,
+		"line": "Chestnut Hill East Line"
+	},
+	"Sedgwick": {
+		"full_name": "Sedgwick",
+		"latitude": 40.062816869,
+		"longitude": -75.185122513,
+		"line": "Chestnut Hill East Line"
+	},
+	"Stenton": {
+		"full_name": "Stenton",
+		"latitude": 40.060563117,
+		"longitude": -75.178832796,
+		"line": "Chestnut Hill East Line"
+	},
+	"Washington Lane": {
+		"full_name": "Washington Lane",
+		"latitude": 40.051058925,
+		"longitude": -75.17153109,
+		"line": "Chestnut Hill East Line"
+	},
+	"Wister": {
+		"full_name": "Wister",
+		"latitude": 40.036182066,
+		"longitude": -75.161465259,
+		"line": "Chestnut Hill East Line"
+	},
+	"Wyndmoor": {
+		"full_name": "Wyndmoor",
+		"latitude": 40.073439093,
+		"longitude": -75.196739398,
+		"line": "Chestnut Hill East Line"
+	},
+	"Allen Lane": {
+		"full_name": "Allen Lane",
+		"latitude": 40.057457918,
+		"longitude": -75.194925115,
+		"line": "Chestnut Hill West Line"
+	},
+	"Carpenter": {
+		"full_name": "Carpenter",
+		"latitude": 40.050928007,
+		"longitude": -75.191618977,
+		"line": "Chestnut Hill West Line"
+	},
+	"Chelten Avenue": {
+		"full_name": "Chelten Avenue",
+		"latitude": 40.029959563,
+		"longitude": -75.181096266,
+		"line": "Chestnut Hill West Line"
+	},
+	"Chestnut Hill West": {
+		"full_name": "Chestnut Hill West",
+		"latitude": 40.076228177,
+		"longitude": -75.208512174,
+		"line": "Chestnut Hill West Line"
+	},
+	"Highland": {
+		"full_name": "Highland",
+		"latitude": 39.833686115,
+		"longitude": -75.39303072,
+		"line": "Chestnut Hill West Line"
+	},
+	"North Philadelphia": {
+		"full_name": "North Philadelphia",
+		"latitude": 39.997272902,
+		"longitude": -75.155269965,
+		"line": "Chestnut Hill West Line"
+	},
+	"Queen Lane": {
+		"full_name": "Queen Lane",
+		"latitude": 40.023258034,
+		"longitude": -75.178067258,
+		"line": "Chestnut Hill West Line"
+	},
+	"St. Martins": {
+		"full_name": "St. Martins",
+		"latitude": 40.065803707,
+		"longitude": -75.204526161,
+		"line": "Chestnut Hill West Line"
+	},
+	"Tulpehocken": {
+		"full_name": "Tulpehocken",
+		"latitude": 40.035122891,
+		"longitude": -75.186958142,
+		"line": "Chestnut Hill West Line"
+	},
+	"Upsal": {
+		"full_name": "Upsal",
+		"latitude": 40.042381972,
+		"longitude": -75.190183173,
+		"line": "Chestnut Hill West Line"
+	},
+	"Bala": {
+		"full_name": "Bala",
+		"latitude": 40.001042706,
+		"longitude": -75.227762618,
+		"line": "Cynwyd Line"
+	},
+	"Cynwyd": {
+		"full_name": "Cynwyd",
+		"latitude": 40.006858264,
+		"longitude": -75.231867758,
+		"line": "Cynwyd Line"
+	},
+	"Wynnefield Avenue": {
+		"full_name": "Wynnefield Avenue",
+		"latitude": 39.99021325,
+		"longitude": -75.225646672,
+		"line": "Cynwyd Line"
+	},
+	"Cheltenham": {
+		"full_name": "Cheltenham",
+		"latitude": 40.057870683,
+		"longitude": -75.092869183,
+		"line": "Fox Chase Line"
+	},
+	"Fox Chase": {
+		"full_name": "Fox Chase",
+		"latitude": 40.075909973,
+		"longitude": -75.083523821,
+		"line": "Fox Chase Line"
+	},
+	"Lawndale": {
+		"full_name": "Lawndale",
+		"latitude": 40.051367653,
+		"longitude": -75.103231799,
+		"line": "Fox Chase Line"
+	},
+	"Olney": {
+		"full_name": "Olney",
+		"latitude": 40.033395612,
+		"longitude": -75.122513926,
+		"line": "Fox Chase Line"
+	},
+	"Ryers": {
+		"full_name": "Ryers",
+		"latitude": 40.063645491,
+		"longitude": -75.086731149,
+		"line": "Fox Chase Line"
+	},
+	"30th Street Station": {
+		"full_name": "30th Street Station",
+		"latitude": 39.956516281,
+		"longitude": -75.181805965,
+		"line": "Joint"
+	},
+	"Elkins Park": {
+		"full_name": "Elkins Park",
+		"latitude": 40.071228057,
+		"longitude": -75.127676759,
+		"line": "Joint"
+	},
+	"Fern Rock Transportation Center": {
+		"full_name": "Fern Rock Transportation Center",
+		"latitude": 40.040884985,
+		"longitude": -75.13480883,
+		"line": "Joint"
+	},
+	"Glenside": {
+		"full_name": "Glenside",
+		"latitude": 40.101353927,
+		"longitude": -75.153746397,
+		"line": "Joint"
+	},
+	"Jefferson": {
+		"full_name": "Jefferson",
+		"latitude": 39.952640798,
+		"longitude": -75.158372027,
+		"line": "Joint"
+	},
+	"Jenkintown-Wyncote": {
+		"full_name": "Jenkintown-Wyncote",
+		"latitude": 40.093146948,
+		"longitude": -75.13772812,
+		"line": "Joint"
+	},
+	"Melrose Park": {
+		"full_name": "Melrose Park",
+		"latitude": 40.05947879,
+		"longitude": -75.129140649,
+		"line": "Joint"
+	},
+	"North Broad St": {
+		"full_name": "North Broad",
+		"latitude": 39.991877955,
+		"longitude": -75.153710546,
+		"line": "Joint"
+	},
+	"Penn Medicine Station": {
+		"full_name": "Penn Medicine Station (University City)",
+		"latitude": 39.948197535,
+		"longitude": -75.189932125,
+		"line": "Joint"
+	},
+	"Suburban Station": {
+		"full_name": "Suburban Station",
+		"latitude": 39.95399019,
+		"longitude": -75.167470972,
+		"line": "Joint"
+	},
+	"Temple U": {
+		"full_name": "Temple University",
+		"latitude": 39.981478976,
+		"longitude": -75.149531787,
+		"line": "Joint"
+	},
+	"Wayne": {
+		"full_name": "Wayne",
+		"latitude": 40.045852546,
+		"longitude": -75.387251711,
+		"line": "Paoli Thorndale Line"
+	},
+	"Ambler": {
+		"full_name": "Ambler",
+		"latitude": 40.152827232,
+		"longitude": -75.224359614,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Chalfont": {
+		"full_name": "Chalfont",
+		"latitude": 40.287780268,
+		"longitude": -75.211072973,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Colmar": {
+		"full_name": "Colmar",
+		"latitude": 40.26849547,
+		"longitude": -75.254079139,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Delaware Valley University": {
+		"full_name": "Delaware Valley University",
+		"latitude": 40.297235472,
+		"longitude": -75.161782791,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Doylestown": {
+		"full_name": "Doylestown",
+		"latitude": 40.306199607,
+		"longitude": -75.130680144,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Fort Washington": {
+		"full_name": "Fort Washington",
+		"latitude": 40.135314061,
+		"longitude": -75.211573966,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Fortuna": {
+		"full_name": "Fortuna",
+		"latitude": 40.259503816,
+		"longitude": -75.266305658,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Gwynedd Valley": {
+		"full_name": "Gwynedd Valley",
+		"latitude": 40.184816397,
+		"longitude": -75.256913171,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Lansdale": {
+		"full_name": "Lansdale",
+		"latitude": 40.243090982,
+		"longitude": -75.284866793,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Link Belt": {
+		"full_name": "Link Belt",
+		"latitude": 40.273891939,
+		"longitude": -75.246741219,
+		"line": "Lansdale Doylestown Line"
+	},
+	"New Britain": {
+		"full_name": "New Britain",
+		"latitude": 40.297490609,
+		"longitude": -75.179640886,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Ninth Street": {
+		"full_name": "Ninth Street",
+		"latitude": 40.250349721,
+		"longitude": -75.278753059,
+		"line": "Lansdale Doylestown Line"
+	},
+	"North Hills": {
+		"full_name": "North Hills",
+		"latitude": 40.112032673,
+		"longitude": -75.169437192,
+		"line": "Lansdale Doylestown Line"
+	},
+	"North Wales": {
+		"full_name": "North Wales",
+		"latitude": 40.214357609,
+		"longitude": -75.277267533,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Oreland": {
+		"full_name": "Oreland",
+		"latitude": 40.118196545,
+		"longitude": -75.183829874,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Penllyn": {
+		"full_name": "Penllyn",
+		"latitude": 40.16971177,
+		"longitude": -75.243958433,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Pennbrook": {
+		"full_name": "Pennbrook",
+		"latitude": 40.230285847,
+		"longitude": -75.281769609,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Allegheny": {
+		"full_name": "Allegheny",
+		"latitude": 40.003859037,
+		"longitude": -75.165425988,
+		"line": "Manayunk Norristown Line"
+	},
+	"Conshohocken": {
+		"full_name": "Conshohocken",
+		"latitude": 40.072114962,
+		"longitude": -75.308640014,
+		"line": "Manayunk Norristown Line"
+	},
+	"East Falls": {
+		"full_name": "East Falls",
+		"latitude": 40.011406087,
+		"longitude": -75.192040975,
+		"line": "Manayunk Norristown Line"
+	},
+	"Elm St": {
+		"full_name": "Elm Street, Norristown",
+		"latitude": 40.120847313,
+		"longitude": -75.345086314,
+		"line": "Manayunk Norristown Line"
+	},
+	"Ivy Ridge": {
+		"full_name": "Ivy Ridge",
+		"latitude": 40.034091941,
+		"longitude": -75.235473133,
+		"line": "Manayunk Norristown Line"
+	},
+	"Main St": {
+		"full_name": "Main Street, Norristown",
+		"latitude": 40.116948988,
+		"longitude": -75.348791988,
+		"line": "Manayunk Norristown Line"
+	},
+	"Manayunk": {
+		"full_name": "Manayunk",
+		"latitude": 40.026788189,
+		"longitude": -75.224968112,
+		"line": "Manayunk Norristown Line"
+	},
+	"Miquon": {
+		"full_name": "Miquon",
+		"latitude": 40.058529095,
+		"longitude": -75.266395889,
+		"line": "Manayunk Norristown Line"
+	},
+	"Norristown Transportation Center": {
+		"full_name": "Norristown Transportation Center",
+		"latitude": 40.112675294,
+		"longitude": -75.344043892,
+		"line": "Manayunk Norristown Line"
+	},
+	"Spring Mill": {
+		"full_name": "Spring Mill",
+		"latitude": 40.074216061,
+		"longitude": -75.286083004,
+		"line": "Manayunk Norristown Line"
+	},
+	"Wissahickon": {
+		"full_name": "Wissahickon",
+		"latitude": 40.016566853,
+		"longitude": -75.210207052,
+		"line": "Manayunk Norristown Line"
+	},
+	"9th St": {
+		"full_name": "9th Street Station",
+		"latitude": 39.943609333,
+		"longitude": -75.216436755,
+		"line": "Joint"
+	},
+	"Angora": {
+		"full_name": "Angora",
+		"latitude": 39.944834374,
+		"longitude": -75.238534118,
+		"line": "Media Wawa Line"
+	},
+	"Clifton-Aldan": {
+		"full_name": "Clifton-Aldan",
+		"latitude": 39.926671138,
+		"longitude": -75.290326878,
+		"line": "Media Wawa Line"
+	},
+	"Elwyn Station": {
+		"full_name": "Elwyn",
+		"latitude": 39.907816964,
+		"longitude": -75.411187216,
+		"line": "Media Wawa Line"
+	},
+	"Fernwood": {
+		"full_name": "Fernwood–Yeadon",
+		"latitude": 39.939681393,
+		"longitude": -75.256050374,
+		"line": "Media Wawa Line"
+	},
+	"Gladstone": {
+		"full_name": "Gladstone",
+		"latitude": 39.932734335,
+		"longitude": -75.282147666,
+		"line": "Media Wawa Line"
+	},
+	"Lansdowne": {
+		"full_name": "Lansdowne",
+		"latitude": 39.937276493,
+		"longitude": -75.271605061,
+		"line": "Media Wawa Line"
+	},
+	"Media": {
+		"full_name": "Media",
+		"latitude": 39.91423358,
+		"longitude": -75.394656,
+		"line": "Media Wawa Line"
+	},
+	"Morton": {
+		"full_name": "Morton",
+		"latitude": 39.908035065,
+		"longitude": -75.328361758,
+		"line": "Media Wawa Line"
+	},
+	"Moylan-Rose Valley": {
+		"full_name": "Moylan-Rose Valley",
+		"latitude": 39.905839008,
+		"longitude": -75.388086536,
+		"line": "Media Wawa Line"
+	},
+	"Primos": {
+		"full_name": "Primos",
+		"latitude": 39.921677486,
+		"longitude": -75.298368306,
+		"line": "Media Wawa Line"
+	},
+	"Secane": {
+		"full_name": "Secane",
+		"latitude": 39.915761986,
+		"longitude": -75.309821346,
+		"line": "Media Wawa Line"
+	},
+	"Swarthmore": {
+		"full_name": "Swarthmore",
+		"latitude": 39.902294437,
+		"longitude": -75.351105576,
+		"line": "Media Wawa Line"
+	},
+	"Wallingford": {
+		"full_name": "Wallingford",
+		"latitude": 39.903746828,
+		"longitude": -75.371611875,
+		"line": "Media Wawa Line"
+	},
+	"Wawa": {
+		"full_name": "Wawa",
+		"latitude": 39.9011842919,
+		"longitude": -75.4597464044,
+		"line": "Media Wawa Line"
+	},
+	"Ardmore": {
+		"full_name": "Ardmore",
+		"latitude": 40.00841607,
+		"longitude": -75.290258296,
+		"line": "Paoli Thorndale Line"
+	},
+	"Berwyn": {
+		"full_name": "Berwyn",
+		"latitude": 40.048088621,
+		"longitude": -75.442462377,
+		"line": "Paoli Thorndale Line"
+	},
+	"Bryn Mawr": {
+		"full_name": "Bryn Mawr",
+		"latitude": 40.021915916,
+		"longitude": -75.315840879,
+		"line": "Paoli Thorndale Line"
+	},
+	"Daylesford": {
+		"full_name": "Daylesford",
+		"latitude": 40.042933021,
+		"longitude": -75.460638274,
+		"line": "Paoli Thorndale Line"
+	},
+	"Devon": {
+		"full_name": "Devon",
+		"latitude": 40.047370276,
+		"longitude": -75.42296749,
+		"line": "Paoli Thorndale Line"
+	},
+	"Downingtown": {
+		"full_name": "Downingtown",
+		"latitude": 40.002075587,
+		"longitude": -75.710520988,
+		"line": "Paoli Thorndale Line"
+	},
+	"Exton": {
+		"full_name": "Exton",
+		"latitude": 40.019435224,
+		"longitude": -75.621724676,
+		"line": "Paoli Thorndale Line"
+	},
+	"Haverford": {
+		"full_name": "Haverford",
+		"latitude": 40.014080456,
+		"longitude": -75.300128185,
+		"line": "Paoli Thorndale Line"
+	},
+	"Malvern": {
+		"full_name": "Malvern",
+		"latitude": 40.03645616,
+		"longitude": -75.515535186,
+		"line": "Paoli Thorndale Line"
+	},
+	"Merion": {
+		"full_name": "Merion",
+		"latitude": 39.997501196,
+		"longitude": -75.251476937,
+		"line": "Paoli Thorndale Line"
+	},
+	"Narberth": {
+		"full_name": "Narberth",
+		"latitude": 40.004878147,
+		"longitude": -75.261483967,
+		"line": "Paoli Thorndale Line"
+	},
+	"Overbrook": {
+		"full_name": "Overbrook",
+		"latitude": 39.98990226,
+		"longitude": -75.249839159,
+		"line": "Paoli Thorndale Line"
+	},
+	"Paoli": {
+		"full_name": "Paoli",
+		"latitude": 40.042959,
+		"longitude": -75.48373,
+		"line": "Paoli Thorndale Line"
+	},
+	"Radnor": {
+		"full_name": "Radnor",
+		"latitude": 40.044738576,
+		"longitude": -75.359436186,
+		"line": "Paoli Thorndale Line"
+	},
+	"Rosemont": {
+		"full_name": "Rosemont",
+		"latitude": 40.028238892,
+		"longitude": -75.327258472,
+		"line": "Paoli Thorndale Line"
+	},
+	"St. Davids": {
+		"full_name": "St. Davids",
+		"latitude": 40.044099452,
+		"longitude": -75.373431952,
+		"line": "Paoli Thorndale Line"
+	},
+	"Strafford": {
+		"full_name": "Strafford",
+		"latitude": 40.049694657,
+		"longitude": -75.403731693,
+		"line": "Paoli Thorndale Line"
+	},
+	"Thorndale": {
+		"full_name": "Thorndale",
+		"latitude": 39.992682171,
+		"longitude": -75.762704366,
+		"line": "Paoli Thorndale Line"
+	},
+	"Villanova": {
+		"full_name": "Villanova",
+		"latitude": 40.038651693,
+		"longitude": -75.342323542,
+		"line": "Paoli Thorndale Line"
+	},
+	"Whitford": {
+		"full_name": "Whitford",
+		"latitude": 40.014710963,
+		"longitude": -75.638456658,
+		"line": "Paoli Thorndale Line"
+	},
+	"Wynnewood": {
+		"full_name": "Wynnewood",
+		"latitude": 40.002836672,
+		"longitude": -75.27309096,
+		"line": "Paoli Thorndale Line"
+	},
+	"Bridesburg": {
+		"full_name": "Bridesburg",
+		"latitude": 40.01068534,
+		"longitude": -75.069943084,
+		"line": "Trenton Line"
+	},
+	"Bristol": {
+		"full_name": "Bristol",
+		"latitude": 40.10493855,
+		"longitude": -74.854819764,
+		"line": "Trenton Line"
+	},
+	"Cornwells Heights": {
+		"full_name": "Cornwells Heights",
+		"latitude": 40.071845338,
+		"longitude": -74.952156161,
+		"line": "Trenton Line"
+	},
+	"Croydon": {
+		"full_name": "Croydon",
+		"latitude": 40.093554229,
+		"longitude": -74.906808033,
+		"line": "Trenton Line"
+	},
+	"Eddington": {
+		"full_name": "Eddington",
+		"latitude": 40.082957925,
+		"longitude": -74.933730953,
+		"line": "Trenton Line"
+	},
+	"Holmesburg Junction": {
+		"full_name": "Holmesburg Junction",
+		"latitude": 40.032745359,
+		"longitude": -75.023679224,
+		"line": "Trenton Line"
+	},
+	"Levittown": {
+		"full_name": "Levittown",
+		"latitude": 40.140138124,
+		"longitude": -74.81714811,
+		"line": "Trenton Line"
+	},
+	"Tacony": {
+		"full_name": "Tacony",
+		"latitude": 40.023237985,
+		"longitude": -75.039025991,
+		"line": "Trenton Line"
+	},
+	"Torresdale": {
+		"full_name": "Torresdale",
+		"latitude": 40.054404132,
+		"longitude": -74.984499148,
+		"line": "Trenton Line"
+	},
+	"Trenton": {
+		"full_name": "Trenton Transit Center",
+		"latitude": 40.21842169,
+		"longitude": -74.753989834,
+		"line": "Trenton Line"
+	},
+	"Ardsley": {
+		"full_name": "Ardsley",
+		"latitude": 40.114130054,
+		"longitude": -75.153164107,
+		"line": "Warminster Line"
+	},
+	"Crestmont": {
+		"full_name": "Crestmont",
+		"latitude": 40.133248863,
+		"longitude": -75.118644666,
+		"line": "Warminster Line"
+	},
+	"Hatboro": {
+		"full_name": "Hatboro",
+		"latitude": 40.175587875,
+		"longitude": -75.102832576,
+		"line": "Warminster Line"
+	},
+	"Roslyn": {
+		"full_name": "Roslyn",
+		"latitude": 40.120909293,
+		"longitude": -75.13404812,
+		"line": "Warminster Line"
+	},
+	"Warminster": {
+		"full_name": "Warminster",
+		"latitude": 40.195142506,
+		"longitude": -75.088976024,
+		"line": "Warminster Line"
+	},
+	"Willow Grove": {
+		"full_name": "Willow Grove",
+		"latitude": 40.143685134,
+		"longitude": -75.114347276,
+		"line": "Warminster Line"
+	},
+	"Bethayres": {
+		"full_name": "Bethayres",
+		"latitude": 40.116477103,
+		"longitude": -75.068690098,
+		"line": "West Trenton Line"
+	},
+	"Forest Hills": {
+		"full_name": "Forest Hills",
+		"latitude": 40.127821327,
+		"longitude": -75.020920366,
+		"line": "West Trenton Line"
+	},
+	"Langhorne": {
+		"full_name": "Langhorne",
+		"latitude": 40.160661005,
+		"longitude": -74.913019004,
+		"line": "West Trenton Line"
+	},
+	"Meadowbrook": {
+		"full_name": "Meadowbrook",
+		"latitude": 40.111320617,
+		"longitude": -75.092473004,
+		"line": "West Trenton Line"
+	},
+	"Neshaminy Falls": {
+		"full_name": "Neshaminy Falls",
+		"latitude": 40.146827732,
+		"longitude": -74.962169296,
+		"line": "West Trenton Line"
+	},
+	"Noble": {
+		"full_name": "Noble",
+		"latitude": 40.104345463,
+		"longitude": -75.124613188,
+		"line": "West Trenton Line"
+	},
+	"Philmont": {
+		"full_name": "Philmont",
+		"latitude": 40.121869783,
+		"longitude": -75.043754031,
+		"line": "West Trenton Line"
+	},
+	"Rydal": {
+		"full_name": "Rydal",
+		"latitude": 40.107378188,
+		"longitude": -75.110644129,
+		"line": "West Trenton Line"
+	},
+	"Somerton": {
+		"full_name": "Somerton",
+		"latitude": 40.130626442,
+		"longitude": -75.0120294,
+		"line": "West Trenton Line"
+	},
+	"Trevose": {
+		"full_name": "Trevose",
+		"latitude": 40.140142291,
+		"longitude": -74.982746671,
+		"line": "West Trenton Line"
+	},
+	"West Trenton": {
+		"full_name": "West Trenton",
+		"latitude": 40.257296742,
+		"longitude": -74.815518291,
+		"line": "West Trenton Line"
+	},
+	"Woodbourne": {
+		"full_name": "Woodbourne",
+		"latitude": 40.190848574,
+		"longitude": -74.890910827,
+		"line": "West Trenton Line"
+	},
+	"Yardley": {
+		"full_name": "Yardley",
+		"latitude": 40.23509412,
+		"longitude": -74.83094707,
+		"line": "West Trenton Line"
+	},
+	"Chester Transportation Center": {
+		"full_name": "Chester Transportation Center",
+		"latitude": 39.849552515,
+		"longitude": -75.359930787,
+		"line": "Wilmington Newark Line"
+	},
+	"Churchmans Crossing": {
+		"full_name": "Churchmans Crossing",
+		"latitude": 39.694532239,
+		"longitude": -75.673147043,
+		"line": "Wilmington Newark Line"
+	},
+	"Claymont": {
+		"full_name": "Claymont",
+		"latitude": 39.797852172,
+		"longitude": -75.451993965,
+		"line": "Wilmington Newark Line"
+	},
+	"Crum Lynne": {
+		"full_name": "Crum Lynne",
+		"latitude": 39.871851704,
+		"longitude": -75.330966362,
+		"line": "Wilmington Newark Line"
+	},
+	"Curtis Park": {
+		"full_name": "Curtis Park",
+		"latitude": 39.908011672,
+		"longitude": -75.265025286,
+		"line": "Wilmington Newark Line"
+	},
+	"Darby": {
+		"full_name": "Darby",
+		"latitude": 39.912949028,
+		"longitude": -75.25455341,
+		"line": "Wilmington Newark Line"
+	},
+	"Eddystone": {
+		"full_name": "Eddystone",
+		"latitude": 39.857423661,
+		"longitude": -75.341661355,
+		"line": "Wilmington Newark Line"
+	},
+	"Folcroft": {
+		"full_name": "Folcroft",
+		"latitude": 39.900556051,
+		"longitude": -75.279755985,
+		"line": "Wilmington Newark Line"
+	},
+	"Glenolden": {
+		"full_name": "Glenolden",
+		"latitude": 39.89627447,
+		"longitude": -75.290017164,
+		"line": "Wilmington Newark Line"
+	},
+	"Marcus Hook": {
+		"full_name": "Marcus Hook",
+		"latitude": 39.821655603,
+		"longitude": -75.419539239,
+		"line": "Wilmington Newark Line"
+	},
+	"Newark": {
+		"full_name": "Newark",
+		"latitude": 39.67018255,
+		"longitude": -75.7527934,
+		"line": "Wilmington Newark Line"
+	},
+	"Norwood": {
+		"full_name": "Norwood",
+		"latitude": 39.891220269,
+		"longitude": -75.302156045,
+		"line": "Wilmington Newark Line"
+	},
+	"Prospect Park": {
+		"full_name": "Prospect Park",
+		"latitude": 39.888127175,
+		"longitude": -75.309415496,
+		"line": "Wilmington Newark Line"
+	},
+	"Ridley Park": {
+		"full_name": "Ridley Park",
+		"latitude": 39.88052708,
+		"longitude": -75.322089237,
+		"line": "Wilmington Newark Line"
+	},
+	"Sharon Hill": {
+		"full_name": "Sharon Hill",
+		"latitude": 39.904257266,
+		"longitude": -75.270915683,
+		"line": "Wilmington Newark Line"
+	},
+	"Wilmington": {
+		"full_name": "Wilmington",
+		"latitude": 39.736952045,
+		"longitude": -75.550934017,
+		"line": "Wilmington Newark Line"
+	},
+	"49th St": {
+		"full_name": "49th Street",
+		"latitude": 39.943609333,
+		"longitude": -75.216436755,
+		"line": "Media Wawa Line"
+	},
+	"Chester TC": {
+		"full_name": "Chester Transportation Center",
+		"latitude": 39.849552515,
+		"longitude": -75.359930787,
+		"line": "Wilmington Newark Line"
+	},
+	"Delaware Valley College": {
+		"full_name": "Delaware Valley College",
+		"latitude": 40.297235472,
+		"longitude": -75.161782791,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Fern Rock TC": {
+		"full_name": "Fern Rock Transportation Center",
+		"latitude": 40.040884985,
+		"longitude": -75.13480883,
+		"line": "Joint"
+	},
+	"Ft Washington": {
+		"full_name": "Fort Washington",
+		"latitude": 40.135314061,
+		"longitude": -75.211573966,
+		"line": "Lansdale Doylestown Line"
+	},
+	"Highland Ave": {
+		"full_name": "Highland Avenue",
+		"latitude": 39.833686115,
+		"longitude": -75.39303072,
+		"line": "Wilmington Newark Line"
+	},
+	"Holmesburg Jct": {
+		"full_name": "Holmesburg Junction",
+		"latitude": 40.032745359,
+		"longitude": -75.023679224,
+		"line": "Trenton Line"
+	},
+	"Market East": {
+		"full_name": "Jefferson Station (Market East)",
+		"latitude": 39.952640798,
+		"longitude": -75.158372027,
+		"line": "Joint"
+	},
+	"Mt Airy": {
+		"full_name": "Mount Airy",
+		"latitude": 40.065255796,
+		"longitude": -75.191044307,
+		"line": "Chestnut Hill East Line"
+	},
+	"Norristown TC": {
+		"full_name": "Norristown Transportation Center",
+		"latitude": 40.112675294,
+		"longitude": -75.344043892,
+		"line": "Manayunk Norristown Line"
+	},
+	"Wayne Jct": {
+		"full_name": "Wayne Junction",
+		"latitude": 40.022423276,
+		"longitude": -75.159950298,
+		"line": "Joint"
+	}
+}
