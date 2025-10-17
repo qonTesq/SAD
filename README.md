@@ -4,9 +4,9 @@
 
 SAD (Septa Accessibility Directory) is a web application built with SvelteKit that provides comprehensive information about SEPTA (Southeastern Pennsylvania Transportation Authority) transit services. It offers an intuitive interface to explore regional rail lines, trolley routes, station amenities, and visual street view imagery for better navigation and planning.
 
-![SAD Light Mode](screenshots/light-mode.png)
+<img width="1845" height="3011" alt="dark mode" src="https://github.com/user-attachments/assets/08671598-9bf1-4f53-a675-e3a29ed4663a" />
 
-![SAD Dark Mode](screenshots/dark-mode.png)
+<img width="1845" height="3035" alt="light mode" src="https://github.com/user-attachments/assets/8b017b54-d9ee-40a5-b0cc-37bb096b2fb3" />
 
 ## Features
 
