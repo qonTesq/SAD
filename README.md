@@ -1,4 +1,4 @@
-> ⚠️ **Archived:** This project is now a public archive. It was initially developed during OwlHacks 2025, a hackathon event.
+> ⚠️ **Archived:** This project is now a public archive. It was initially developed during OwlHacks 2025 hackathon.
 
 # Septa Accessibility Directory (SAD)
 
